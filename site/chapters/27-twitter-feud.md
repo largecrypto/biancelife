@@ -325,6 +325,6 @@ CZ 这一周高频预告书的发布——捐给慈善、书名由来、与 @sco
 <div class="feud-disclaimer">
 
 本页所有推文均通过公开 X GraphQL API（x-api skill）抓取，原推 URL 已全部标注；数字互动指标采集时间为 2026-04-10。中文翻译为编者整理，力求忠实原意；Star_OKX 的攻击推文本人原本就同时发布了中英双语版本，本页均按发布顺序完整呈现。<br>
-原始 JSON 数据：<a href="/data/twitter-feud.json" target="_blank">/data/twitter-feud.json</a>
+原始 JSON 数据：<a href="/biancelife/data/twitter-feud.json" target="_blank">/biancelife/data/twitter-feud.json</a>
 
 </div>
